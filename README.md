@@ -3,7 +3,7 @@
 <h2>Engineering Student</h2>
 
 <p>
-I'm a passionate Computer Science student who loves turning ideas  
+I'm a passionate Computer Science & Data Science student who loves turning ideas  
 into meaningful and impactful tech solutions.
 </p>
 
