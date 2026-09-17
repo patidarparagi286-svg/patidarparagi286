@@ -1,84 +1,50 @@
-<h1 align="center">Hii 👋 I'm Paragi Patidar</h1>
+# Hii 👋 I'm Paragi Patidar
 
+### 🎯 Data Science Undergraduate | Python Developer | AI Enthusiast
 
+📊 Exploring data to uncover insights, build visual stories, and solve real-world problems. Currently focusing on Machine Learning, AI Agents, and Core CSE-DS Fundamentals.
 
-<h3 align="center">
-  <b>Engineering Student</b>
-</h3>
+[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://python.org)
+[![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)](https://isocpp.org)
+[![GCP](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white)](https://cloud.google.com)
+[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/patidarparagi286-svg)
 
-<p align="center">
-🎯 Python Developer | C & C++ Programmer | DSA Learner | Data Science Enthusiast</p>
-<p align="center">
- 📊 Exploring data to uncover insights, build visual stories, and solve real problems.
-  Currently exploring web development and core CSE-DS fundamentals.
-</p>
+---
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/C-00599C?logo=c&logoColor=white"/>
-  <img src="https://img.shields.io/badge/C++-004482?logo=cplusplus&logoColor=white"/>
-  <img src="https://img.shields.io/badge/HTML-E34F26?logo=html5&logoColor=white"/>
-  <img src="https://img.shields.io/badge/CSS-1572B6?logo=css3&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?logo=github"/>
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?logo=visualstudiocode"/>
-  <img src="https://img.shields.io/badge/Google%20Colab-F9AB00?logo=googlecolab&logoColor=black"/>
-</p>
+## 🙋‍♀️ About Me
 
-<hr>
-<hr>
+I am a Data Science undergraduate student at **Indore Institute of Science and Technology (IIST)**. I enjoy building projects, participating in hackathons, and solving complex problems using technology.
 
+- 🔭 **Currently Working On:** Multi-Agent AI systems and Machine Learning pipelines on GCP.
+- 🌱 **Learning:** Advanced Data Structures & Algorithms (C++), MLOps, and Model Deployment.
+- ⚡ **Interests:** Prompt Engineering, Data Visualization, and Collaborative AI Tools.
 
-<h2>About Me</h2>
+---
 
-<p >
-I am Paragi Patidar, a Data Science undergraduate student at Indore Institute of Science and Technology (IIST), Indore. I enjoy building projects, participating in hackathons, and solving real-world problems using technology. Currently, I’m focusing on:
-</p>
-<ul>
-    <li>Python & AI development</li>
-    <li>Building projects with collaborative team efforts</li>
-    <li>Data Analysis, Visualization & Dashboard creation</li>
-    <li>Prompt Engineering for AI tools</li>
-    <li>Strengthening problem-solving & DSA skills using C & C++</li>
-  </ul>
+## 🔧 Technical Skills
 
-<hr>
-<h2>🔧 Technical Skills</h2>
-  <h3>Languages & Markup</h3>
-  <p>Python | C | C++ | HTML | CSS | JavaScript</p>
+| Category | Technologies |
+| --- | --- |
+| **Languages** | Python, C, C++, HTML, CSS, JavaScript |
+| **Libraries & Frameworks** | Pandas, NumPy, Scikit-Learn, Matplotlib, Seaborn |
+| **Tools & Platforms** | GitHub, VS Code, Google Colab, Google Cloud Platform (GCP) |
+| **Core Concepts** | Data Structures & Algorithms (DSA), OOPs, Machine Learning |
 
-  <h3>Libraries & Tools</h3>
-  <p> GitHub | VS Code | Google Colab </p>
+---
 
-  <h3>Concepts</h3>
-  <p>Object-Oriented Programming (OOP) | Data Structures & Algorithms (DSA)</p>
-<hr>
+## 📌 Featured Projects
 
-<h2>📌 Projects</h2>
+### 🎓 [SkillBridge AI](https://github.com/patidarparagi286-svg/SkillBridge-AI)
+A collaborative **multi-agent AI platform** that acts as a personalized career mentor, providing skill-gap analysis, custom learning roadmaps, and mock interview coaching.
+- **Tech Stack:** HTML, CSS, JavaScript, Multi-Agent Architecture
 
-  <div class="project">
-    <h3>🎬 Scriptly.AI – Smart Video Script Generator</h3>
-    <p>An AI-powered tool that automatically generates video scripts based on user input using agent-based AI logic.</p>
-    <p class="tech">Tech Used: Python, AI Agents, Prompt Engineering</p>
-  </div>
-<hr>
+### 🎬 Scriptly.AI – Smart Video Script Generator
+An AI-powered tool that automatically generates tailored video scripts based on user input using agent-based logic.
+- **Tech Stack:** Python, AI Agents, Prompt Engineering
 
-<h2>🌱 Currently Learning</h2>
-  <ul>
-    <li>Data Structures & Algorithms (DSA)</li>
-    <li>Python</li>
-    <li>Machine Learning</li>
-    <li>Data Visualization Tools</li>
-  </ul>
-<hr>
+---
 
-<h2>🌐 Socials</h2>
+## 🌐 Connect with Me
 
-<p >
-  <a href="https://github.com/patidarparagi286-svg">
-    <img src="https://img.shields.io/badge/GitHub-000?logo=github&logoColor=white">
-  </a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/paragi-patidar/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white">
-  </a>
-</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/paragi-patidar/)
+[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/patidarparagi286-svg)
