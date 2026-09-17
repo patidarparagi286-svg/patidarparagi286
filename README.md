@@ -66,6 +66,8 @@ I am Paragi Patidar, a Data Science undergraduate student at Indore Institute of
   <ul>
     <li>Data Structures & Algorithms (DSA)</li>
     <li>Python</li>
+    <li>Machine Learning</li>
+    <li>Data Visualization Tools</li>
   </ul>
 <hr>
 
